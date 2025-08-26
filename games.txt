@@ -1,0 +1,23 @@
+# ------------------------------------[UPDATE]--------------------------------------
+# Title: Personal block list - Addictive Puzzle Games List
+# Expires: 30 days
+# License: https://unlicense.org
+# ------------------------------------[SUPPORT]-------------------------------------
+# You can support by:
+# - reporting additional game sites
+# -------------------------------------[INFO]---------------------------------------
+#
+# Addictive Puzzle Game Block List
+# ------------------------------------[FILTERS]-------------------------------------
+0.0.0.0 puzzle-nonograms.com
+0.0.0.0 puzzle-pipes.com
+0.0.0.0 puzzle-galaxies.com
+0.0.0.0 puzzle-thermometers.com
+0.0.0.0 puzzle-tents.com
+0.0.0.0 puzzle-batleships.com
+0.0.0.0 octordle.com
+0.0.0.0 worldofsolitaire.com
+0.0.0.0 puzzle-minesweeper.com
+0.0.0.0 puzzle-aquarium.com
+0.0.0.0 puzzle-binairo.com
+0.0.0.0 quordle.com
